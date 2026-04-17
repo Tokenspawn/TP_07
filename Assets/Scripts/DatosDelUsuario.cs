@@ -13,6 +13,8 @@ public class DatosDelUsuario : MonoBehaviour
     {
         Debug.Log("Mi nombre es "+ nombre +" tengo "+ Edad + " años, mido " + Estatura + " metros de altura y es " + EsONoDonante);
     }
+
+    // Update is called once per frame
     void Update()
     {
         
